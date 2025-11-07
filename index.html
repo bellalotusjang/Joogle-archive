@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joogle</title>
+  <style>
+    body {
+      background-color: #2e2d2d;
+      color: #fff;
+      font-family: 'Inter', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      justify-content: space-between; 
+    }
+
+    .container {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      width: 100%;
+    }
+
+    .logo {
+      margin-top: 240px;
+    }
+
+    .logo h1 {
+      font-size: 80px;
+      letter-spacing:3px;
+      letter-spacing: -3px;
+    }
+
+    .search-box {
+      display: flex;
+      justify-content: center;  
+      align-items: center;      
+      gap: 12px;                 
+      margin-top: 20px;
+      width: 90%;
+      max-width: 600px;
+    }
+
+    .search-box input {
+      margin-top: -40px;
+      flex-grow: 1;
+      left: 100px;
+      padding: 12px 16px;
+      border-radius: 24px;
+      border: 1px solid #ccc;
+      background-color: #303134;
+      outline: none;
+      color: #fff;
+      font-size: 16px;
+    }
+
+    .search-box button {
+      padding: 12px 20px;
+      margin-top: -40px;
+      border: none;
+      border-radius: 24px;
+      background-color: #4285F4;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 16px;
+      display: flex;             
+      align-items: center;
+      justify-content: center;
+      transition:background-color 0.2s;
+      flex-shrink: 0;
+    }
+
+
+
+    .search-box button:hover {
+          background-color: #357ae8;
+        }
+
+    .nav {
+          margin-top: 30px;
+          display: flex;
+          justify-content: center;
+          gap: 10px;
+          flex-wrap: wrap;
+          padding: 0 10px;
+        }
+
+    .nav a {
+          background-color: #303134;
+          color: #e8eaed;
+          text-decoration: none;
+          font-size: 14px;
+          padding: 10px 20px;
+          border-radius: 6px;
+          transition: background-color 0.2s;
+          margin-bottom: 10px;
+        }
+
+    .nav a:hover {
+          background-color: #3c4043;
+        }
+
+    footer {
+          position: absolute;
+          bottom: 15px;
+          font-size: 12px;
+          color: #777;
+          text-align: center;
+          margin-top: auto;
+        }
+
+    @media (max-width: 768px) {
+      body {
+        background-color: white;
+        color: #2e2d2d;
+       }
+      
+       .logo {
+        margin-top: 150px;
+       }
+
+      .logo h1 {
+        font-size: 50px
+      }
+    }
+
+    .search-box input {
+      width: 90%
+      border: 1px solid #ccc;
+      background-color: #f0f0f0;
+      color: 2e2d2d; 
+    }
+
+    .nav a {
+      font-size: 12px;
+      padding: 8px 16px;
+
+    }
+
+    .footer {
+      color: #999;
+    }
+      
+    </style>
+    </head>
+
+    <body>
+      <div class="container">
+        <div class="logo">
+          <h1>Joogle</h1>
+        </div>
+
+        <div class="search-box">
+  <input type="text" placeholder="검색어를 입력하세요" />
+  <button>검색</button>
+</div>
+
+        <div class="nav">
+          <a href="resume.html" target="_blank">RESUME</a>
+          <a href="https://www.youtube.com/@nadocoding" target="_blank">SITE 1</a>
+          <a href="https://www.youtube.com/watch?v=lpfhD2InQQM" target="_blank">SITE 2</a>
+          <a href="https://www.youtube.com/@Bodeumofficial" target="_blank">SITE 3</a>
+          <a href="https://jangcarru20100919.tistory.com" target="_blank">CONTACT</a>
+        </div>
+
+        <footer>2025 Joogle. ALL rights reserved.</footer>
+      </div>
+    </body>
+    </html>
